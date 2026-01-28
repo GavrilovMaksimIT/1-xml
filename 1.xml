@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE timeTable SYSTEM "1.dtd">
+
+<timeTable>
+    <complexes>
+        <complex code="XM1">
+            <name>Home</name>
+            <address>Belocrovsk</address>
+        </complex>
+        <complex code="XM2">
+            <name>XMLL</name>
+            <address>11.3 class</address>
+        </complex>
+    </complexes>
+
+    <lessons>
+        <lesson no="1" complex="XM1">
+            <date>09.10.07</date>
+            <time>07:07</time>
+        </lesson>
+        <lesson no="2" complex="XM2">
+            <date>01.07.09</date>
+            <time>5:30</time>
+        </lesson>
+        <lesson no="3" complex="XM3">
+            <date>12.09.21</date>
+            <time>09:25</time>
+        </lesson>
+    </lessons>
+</timeTable>

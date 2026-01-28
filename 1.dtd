@@ -1,0 +1,14 @@
+<!ELEMENT timeTable (complexes, lessons)>
+<!ELEMENT lessons (lesson+)>
+<!ELEMENT complexes (complex+)>
+<!ELEMENT lesson (date, time)>
+<!ELEMENT complex (name, address)>
+<!ELEMENT date (#PCDATA) >
+<!ELEMENT time (#PCDATA) >
+<!ELEMENT name (#PCDATA) >
+<!ELEMENT address (#PCDATA) >
+<!ATTLIST complex code ID #REQUIRED>
+<!ATTLIST lesson 
+    no CDATA #REQUIRED
+    complex IDREF #REQUIRED
+ >
